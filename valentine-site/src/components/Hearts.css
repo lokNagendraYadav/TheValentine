@@ -1,0 +1,32 @@
+.hearts-container {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+/* individual heart */
+.heart {
+  position: absolute;
+  bottom: -20px;
+  animation: floatUp linear infinite;
+
+  cursor: default;
+  transition: color 0.4s ease, transform 0.4s ease;
+}
+
+/* hover effect */
+.heart:hover {
+  color: gold;          /* 💛 turn gold */
+  transform: scale(1.2);
+}
+
+
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-120vh);
+  }
+}

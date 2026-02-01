@@ -1,0 +1,14 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+
+  background: linear-gradient(135deg, #ffb6c1, #ffdde1);
+  /* 👆 soft valentine pink */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  position: relative;
+}
